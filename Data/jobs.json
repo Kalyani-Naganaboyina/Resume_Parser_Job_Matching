@@ -1,0 +1,27 @@
+[
+    {
+        "job_id": 201,
+        "title": "Python Developer",
+        "required_skills": [
+            "Python",
+            "SQL",
+            "Django"
+        ],
+        "min_experience": 0,
+        "location": "Hyderabad",
+        "status": "Open"
+    },
+    {
+        "job_id": 202,
+        "title": "Front End Developer",
+        "required_skills": [
+            "html",
+            "css",
+            "react.js",
+            "mysql"
+        ],
+        "min_experience": 1,
+        "location": "Bangalore",
+        "status": "Open"
+    }
+]

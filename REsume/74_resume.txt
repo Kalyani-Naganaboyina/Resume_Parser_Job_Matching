@@ -1,0 +1,7 @@
+Name: Kalyani Naganaboyina
+Email: kalyani@gmail.com
+Mobile: 9876543210
+Skills: Python, SQL, Java, HTML, CSS
+Education: B.Tech Artificial Intelligence and Machine Learning
+Experience: 0
+Projects: Sentiment Analysis, Autism Prediction

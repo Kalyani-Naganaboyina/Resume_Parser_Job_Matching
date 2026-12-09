@@ -1,0 +1,57 @@
+Name: MUGULI BHAGYASHREE
+
+Location: Hyderabad, Telangana
+
+Email: bhagyashreemuguli15@gmail.com
+
+Mobile: 7852977148
+
+LinkedIn: linkedin.com/in/bhagyashree-muguli
+
+GitHub: github.com/bhagyas89
+
+Professional Summary: Motivated B.Tech Computer Science graduate with knowledge of data handling, documentation, software development, MS Excel, Word, Power BI, SQL and database management. Strong analytical thinking, problem-solving, teamwork and organizational skills. Interested in Process Associate and Customer Support roles.
+
+Skills:
+- Programming Languages: Python, Java
+- MS Office: MS Excel, MS Word, PowerPoint
+- Data Handling: Data Entry, Data Validation, Data Management
+- Database: SQL, MySQL, MongoDB
+- Reporting Tools: Power BI
+- Professional Skills: Communication, Problem-Solving, Teamwork, Time Management, Attention to Detail, Adaptability
+
+Education:
+1. B.Tech in Computer Science and Engineering (IoT) – GITAM University, Visakhapatnam (2022–2026), CGPA: 8.09/10.
+2. Intermediate (ISC), MBiPC – Sunabeda Public School, Koraput, Odisha (2020–2022).
+3. ICSE (Class X) – Jeevan Jyothi Convent School, Odisha (2018–2020).
+
+Experience: Internship Experience
+
+1. National Aluminium Company Limited (NALCO) – Software Development Intern (June 2025 – July 2025).
+2. Excelerate – Data Visualization Intern (February 2025 – March 2025).
+3. Google Cloud Engineering – EduSkills (May 2025).
+
+Projects:
+1. Job Portal Web Application – MERN Stack (March 2026).
+   - Developed a full-stack job portal with candidate registration, job postings and application tracking.
+   - Technologies: React.js, Node.js, Express.js, MongoDB.
+   - GitHub: github.com/bhagyas89/job-portal
+
+2. Garbage Segmentation – Efficient Waste Management (November 2025).
+   - Developed a CNN-based image segmentation system to classify biodegradable, recyclable and non-recyclable waste.
+   - Technologies: CNN, Python, Image Processing.
+   - GitHub: github.com/bhagyas89/Garbage-Segmentation-for-Efficient-Waste-Management
+
+Certifications:
+1. Accenture LearnVantage – Primer: Security, Cloud and AWS (May 2026).
+2. ServiceNow Micro-Certification – Flow Designer.
+3. Power BI and Data Analytics.
+4. Java Programming for Beginners.
+5. CCNA – Networking Fundamentals.
+6. Data Science for Engineers – NPTEL.
+
+Achievements & Activities:
+1. Active Member of the Centre for Autonomous Systems (CAS), GITAM University.
+2. Worked as Team Lead during the NALCO Job Portal development project.
+3. Participated in technical activities and hands-on projects involving software development, IoT and emerging technologies.
+4. Successfully completed internships and technical training programs in software development, data analytics and cloud computing.

@@ -1,0 +1,87 @@
+[
+    {
+        "candidate_id": 101,
+        "name": "Kalyani",
+        "email": "kalyani@gmail.com",
+        "mobile": "9876543210",
+        "skills": [
+            "Python",
+            "SQL",
+            "Java"
+        ],
+        "education": "B.Tech",
+        "experience": 0,
+        "projects": [
+            "Sentiment Analysis"
+        ]
+    },
+    {
+        "candidate_id": 102,
+        "name": "pavan",
+        "email": "pavan@gmail.com",
+        "mobile": "9100239511",
+        "skills": [
+            "html",
+            "css",
+            "Javascript",
+            "bootstrap",
+            "react.js"
+        ],
+        "education": "B.Tech",
+        "experience": 2,
+        "projects": [
+            "Ecommerce website"
+        ]
+    },
+    {
+        "candidate_id": 103,
+        "name": "Kalyani Naganaboyina",
+        "email": "kalyani@gmail.com",
+        "mobile": "9876543210",
+        "skills": [
+            "Python",
+            "SQL",
+            "Java",
+            "HTML",
+            "CSS"
+        ],
+        "education": "B.Tech Artificial Intelligence and Machine Learning",
+        "experience": 0,
+        "projects": [
+            "Sentiment Analysis",
+            "Autism Prediction"
+        ]
+    },
+    {
+        "candidate_id": 104,
+        "name": "Rishi",
+        "email": "rishi@gmail.com",
+        "mobile": "8534456678",
+        "skills": [
+            "python",
+            "mysql",
+            "machine learning",
+            "AI"
+        ],
+        "education": "BTech",
+        "experience": 0,
+        "projects": [
+            "Online book shoping"
+        ]
+    },
+    {
+        "candidate_id": 105,
+        "name": "MUGULI BHAGYASHREE",
+        "email": "bhagyashreemuguli15@gmail.com",
+        "mobile": "7852977148",
+        "skills": [
+            "- Programming Languages: Python",
+            "Java"
+        ],
+        "education": "1. B.Tech in Computer Science and Engineering (IoT) \u00e2\u20ac\u201c GITAM University, Visakhapatnam (2022\u00e2\u20ac\u201c2026), CGPA: 8.09/10.",
+        "experience": 0,
+        "projects": [
+            "1. Job Portal Web Application \u00e2\u20ac\u201c MERN Stack (March 2026)."
+        ]
+    }
+]
